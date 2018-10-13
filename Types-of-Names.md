@@ -4,7 +4,7 @@ The following evocative list of name types is published by the American "[Americ
 
 > on·o·mas·tics (ŏn′ə-măs′ tĭks) singular noun [French onomastique, from Greek onomastikos, to name, from onoma, name]: the study of the origin, history, and use of proper names.
 
-For additional resources on onomastics, including websites, journals and communities from all over the world, click [here](http://www.americannamesociety.org/category/resources).
+For additional resources on onomastics, including websites, journals and communities from all over the world, click [here](http://www.americannamesociety.org/category/resources).  For a refreshing romp through the last several "best names of the year", see: [http://www.americannamesociety.org/about/names-of-the-year](http://www.americannamesociety.org/about/names-of-the-year)
 
 ### Types of Names
 
