@@ -1,5 +1,7 @@
 # Sovereignty in the Digital Age
 
+* Scratch Notes: [https://hackmd.io/VyTJbddPQIeaIDZZWCWZxg](https://hackmd.io/VyTJbddPQIeaIDZZWCWZxg)
+
 ## Emerging Concepts of Sovereignty
 
 ### Blockchain-Based Distributed Autonomous Organizations 
