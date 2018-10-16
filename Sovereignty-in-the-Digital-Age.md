@@ -43,5 +43,5 @@ Montreal Convention
 Limitation of Liability Act (maritime)
 
 ## Oddities:
-Sea Land
-Srpska
+Sea Land (see: https://en.wikipedia.org/wiki/Principality_of_Sealand and https://www.sealandgov.org)
+Srpska (see: https://en.wikipedia.org/wiki/Republika_Srpska)
